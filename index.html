@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gamalapally Madhava Sai Krishna | IC Design & VLSI Engineer | Graduate Applicant</title>
+  <meta name="description" content="Academic & Engineering Portfolio of Gamalapally Madhava Sai Krishna. Specialized in Low-Power Digital IC Design, RISC-V Architectures, Hardware Accelerators, and RTL-to-GDSII Physical Design.">
+  <meta name="keywords" content="IC Design, VLSI, Physical Design, RISC-V, Cadence Innovus, RTL to GDSII, Hardware Acceleration, Master's Applicant, NTU, ECE">
+  <meta name="author" content="Gamalapally Madhava Sai Krishna">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><rect x='25' y='25' width='50' height='50' rx='8' fill='%2306b6d4'/><path d='M35 50h30M50 35v30' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/></svg>">
+
+  <!-- Google Fonts: Inter & JetBrains Mono for Hardware/VLSI aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for modern hardware & academic icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Silicon Grid Canvas Background -->
+  <canvas id="siliconCanvas" class="silicon-bg" aria-hidden="true"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-chip"><i class="fa-solid fa-microchip"></i></span>
+        <div class="logo-text">
+          <span class="logo-name">G. M. Sai Krishna</span>
+          <span class="logo-sub">IC DESIGN &bull; VLSI</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#research" class="nav-link">Research Focus</a></li>
+          <li class="nav-item"><a href="#interactive-lab" class="nav-link">Silicon Lab</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills & EDA</a></li>
+          <li class="nav-item"><a href="#experience" class="nav-link">Training</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons & Theme Toggle -->
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary">
+          <span>Get in Touch</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>Prospective Master's / Ph.D. Researcher &bull; IC Design</span>
+          </div>
+
+          <h1 class="hero-title">
+            Designing Tomorrow’s <br>
+            <span class="gradient-text">Low-Power Silicon</span> &amp; Architectures
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>Gamalapally Madhava Sai Krishna</strong> &mdash; Electronics &amp; Communication Engineering undergraduate at 
+            <strong>VFSTR</strong>. Dedicated to <strong>Digital IC Design, RISC-V Architectures, Custom Hardware Acceleration</strong>, 
+            and industry-standard <strong>RTL-to-GDSII ASIC physical design</strong>.
+          </p>
+
+          <div class="hero-target-banner">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <strong>Targeting Graduate Studies (M.S. / Ph.D.)</strong>
+              <p>Specialization in IC Design, Computer Architecture &amp; VLSI Systems (Target: National Taiwan University &amp; global semiconductor hubs).</p>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-microchip"></i>
+              <span>Explore Projects</span>
+            </a>
+            <a href="#interactive-lab" class="btn btn-secondary">
+              <i class="fa-solid fa-diagram-project"></i>
+              <span>Interactive RTL / ASIC Lab</span>
+            </a>
+            <a href="mailto:madhavsaikrishna123@gmail.com" class="btn btn-outline">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Contact Directly</span>
+            </a>
+          </div>
+
+          <!-- Quick Stats Cards -->
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-value">32-bit</div>
+              <div class="metric-label">RISC-V RTL-to-GDSII</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">45 nm</div>
+              <div class="metric-label">Cadence ASIC Node Study</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">Edge AI</div>
+              <div class="metric-label">Hardware Acceleration</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">7.12 / 10</div>
+              <div class="metric-label">CGPA &bull; VFSTR ECE</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Silicon Chip Art & Schematic Display -->
+        <div class="hero-visual">
+          <div class="chip-frame">
+            <div class="chip-corner tl"></div>
+            <div class="chip-corner tr"></div>
+            <div class="chip-corner bl"></div>
+            <div class="chip-corner br"></div>
+            
+            <div class="chip-die">
+              <div class="die-header">
+                <span class="die-tag">RISC-V SOC CORE</span>
+                <span class="die-status"><i class="fa-solid fa-bolt"></i> 45nm ASIC Flow</span>
+              </div>
+              
+              <!-- Mini Interactive Architecture Preview -->
+              <div class="mini-die-layout">
+                <div class="die-block block-core">
+                  <span class="block-title">RV32I Core</span>
+                  <span class="block-desc">5-Stage Pipeline</span>
+                </div>
+                <div class="die-block block-accel active-pulse">
+                  <span class="block-title">Custom MAC Engine</span>
+                  <span class="block-desc">Edge AI Accelerator</span>
+                </div>
+                <div class="die-block block-sram">
+                  <span class="block-title">SRAM Memory Subsystem</span>
+                  <span class="block-desc">Low-Latency Scratchpad</span>
+                </div>
+                <div class="die-block block-ctrl">
+                  <span class="block-title">MMIO &amp; Bus Arbiter</span>
+                  <span class="block-desc">Clock Gated</span>
+                </div>
+              </div>
+
+              <div class="die-specs">
+                <div class="spec-row">
+                  <span>Target EDA:</span>
+                  <code>Cadence Genus &bull; Innovus</code>
+                </div>
+                <div class="spec-row">
+                  <span>FPGA Prototype:</span>
+                  <code>Xilinx Vivado</code>
+                </div>
+                <div class="spec-row">
+                  <span>Verification:</span>
+                  <code>Verilog HDL &bull; UVM concepts</code>
+                </div>
+              </div>
+
+              <div class="die-footer">
+                <span class="die-status-badge"><i class="fa-solid fa-check-circle"></i> PPA Optimized</span>
+                <span class="die-hash">ID: GMSK-VLSI-2027</span>
+              </div>
+            </div>
+
+            <!-- Decorative floating semiconductor pins -->
+            <div class="chip-pins pins-top"></div>
+            <div class="chip-pins pins-bottom"></div>
+            <div class="chip-pins pins-left"></div>
+            <div class="chip-pins pins-right"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & ACADEMIC OBJECTIVE -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Profile &amp; Vision</span>
+          <h2 class="section-title">Academic Background &amp; Research Intent</h2>
+          <p class="section-subtitle">A synthesis of foundational circuit engineering, rigorous RTL modeling, and deep commitment to hardware acceleration.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio">
+            <h3 class="about-heading">
+              Engineering Foundations &amp; Research Mission
+            </h3>
+            <p>
+              I am an undergraduate in <strong>Electronics and Communication Engineering</strong> at 
+              <strong>Vignan's Foundation for Science, Technology and Research (VFSTR)</strong>, expected to graduate in <strong>2027</strong>. 
+              My academic trajectory is centered on bridging the gap between high-level architectural innovation and silicon-level physical realization.
+            </p>
+            <p>
+              Having worked through hands-on <strong>RTL-to-GDSII ASIC design flows using Cadence Genus, Innovus, Tempus, and Voltus</strong>, 
+              as well as FPGA design in <strong>Xilinx Vivado</strong>, I focus on optimizing <strong>Power, Performance, and Area (PPA)</strong> 
+              for domain-specific hardware accelerators and low-power processors.
+            </p>
+            <p>
+              <strong>Master's Degree Objective:</strong> I am actively preparing for graduate admissions with a focus on Integrated Circuit Design 
+              and Computer Architecture at premier institutions such as <strong>National Taiwan University (NTU)</strong>. My goal is to join an active 
+              research group tackling <em>low-power digital ICs, next-generation RISC-V extensions, and hardware accelerators for edge artificial intelligence</em>.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fa-solid fa-microscope highlight-icon"></i>
+                <div>
+                  <strong>Research Poster Presenter</strong>
+                  <span>Presented on Neural Network Hardware for Edge AI at Osmania University.</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-award highlight-icon"></i>
+                <div>
+                  <strong>Industrial Physical Design Training</strong>
+                  <span>Trained on Cadence backend flow with Entuple Technologies &amp; SSIT.</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-people-group highlight-icon"></i>
+                <div>
+                  <strong>Leadership &amp; Collaboration</strong>
+                  <span>Elected Class Representative for 3 consecutive years; Hackathon &amp; Expo coordinator.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Academic Timeline & Education Card -->
+          <div class="about-education-card">
+            <h3 class="card-title"><i class="fa-solid fa-graduation-cap"></i> Academic Milestones</h3>
+            
+            <div class="timeline">
+              <div class="timeline-item active">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023 &ndash; 2027 (Expected)</div>
+                <h4 class="timeline-degree">B.Tech in Electronics and Communication Engineering</h4>
+                <div class="timeline-inst">Vignan's Foundation for Science, Technology and Research (VFSTR), Guntur</div>
+                <div class="timeline-grade">CGPA: <strong>7.12 / 10.0</strong></div>
+                <p class="timeline-notes">Core Subjects: Digital Logic Design, VLSI Design, Computer Architecture, CMOS Analog &amp; Digital Circuits, Signals &amp; Systems, Microprocessors.</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2021 &ndash; 2023</div>
+                <h4 class="timeline-degree">Higher Secondary / Intermediate (MPC)</h4>
+                <div class="timeline-inst">Sri Chaitanya Junior College</div>
+                <div class="timeline-grade">Score: <strong>63.50%</strong></div>
+                <p class="timeline-notes">Mathematics, Physics, Chemistry core foundations.</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2020 &ndash; 2021</div>
+                <h4 class="timeline-degree">Secondary School Certificate (Class X)</h4>
+                <div class="timeline-inst">Bhashyam High School</div>
+                <div class="timeline-grade">Score: <strong>99.33%</strong></div>
+                <p class="timeline-notes">Top academic distinction in science and mathematics.</p>
+              </div>
+            </div>
+
+            <div class="target-callout">
+              <div class="callout-badge">Destination</div>
+              <div class="callout-content">
+                <strong>Target: M.S. in IC Design &bull; NTU / Global Top VLSI</strong>
+                <span>Focus: Low-Power SoCs, Edge-AI Compute In Memory, Heterogeneous RISC-V Accelerators.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH FOCUS AREAS -->
+    <section class="section section-dark" id="research">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Academic Interests</span>
+          <h2 class="section-title">Research Focus &amp; Investigation Areas</h2>
+          <p class="section-subtitle">Exploring architectural efficiency and silicon-level trade-offs for edge and compute-intensive workloads.</p>
+        </div>
+
+        <div class="research-grid">
+          <!-- Pillar 1 -->
+          <div class="research-card">
+            <div class="card-icon-wrapper">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3 class="card-heading">Low-Power Digital ICs &amp; CMOS Logic</h3>
+            <p class="card-text">
+              Investigating dynamic and static power dissipation mechanisms in modern CMOS nodes. Applying multi-Vt cells, 
+              aggressive clock-gating strategies, voltage islands, and datapath restructuring to maximize energy efficiency 
+              under constrained thermal envelopes.
+            </p>
+            <div class="card-pills">
+              <span>Clock Gating</span>
+              <span>Sub-threshold Leaks</span>
+              <span>PPA Trade-offs</span>
+              <span>Multi-Vt</span>
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="research-card">
+            <div class="card-icon-wrapper">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <h3 class="card-heading">RISC-V &amp; Custom Accelerator SoCs</h3>
+            <p class="card-text">
+              Modular hardware-software co-design using the open-standard RISC-V ISA. Designing domain-specific 
+              accelerators (such as custom Multiply-Accumulate units for matrix operations) coupled via memory-mapped 
+              interfaces and tightly integrated SRAM hierarchies.
+            </p>
+            <div class="card-pills">
+              <span>RV32I Core</span>
+              <span>MAC Accelerators</span>
+              <span>Memory Subsystems</span>
+              <span>MMIO</span>
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="research-card">
+            <div class="card-icon-wrapper">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3 class="card-heading">Physical Design &amp; Timing Closure</h3>
+            <p class="card-text">
+              Hands-on backend implementation from synthesized netlist to layout. Proficient in floorplanning, 
+              power planning, Clock Tree Synthesis (CTS), global/detail routing, Static Timing Analysis (STA), 
+              setup/hold closure, and IR drop reliability analysis using Cadence Innovus and Tempus.
+            </p>
+            <div class="card-pills">
+              <span>Floorplanning</span>
+              <span>CTS Optimization</span>
+              <span>STA Closure</span>
+              <span>Cadence Innovus</span>
+            </div>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="research-card">
+            <div class="card-icon-wrapper">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h3 class="card-heading">Hardware Acceleration for Edge AI</h3>
+            <p class="card-text">
+              Researching silicon architectures capable of executing quantized neural network inference locally with ultra-low latency. 
+              Author of technical poster presented at Osmania University on VLSI implementation of neural networks for Edge AI.
+            </p>
+            <div class="card-pills">
+              <span>Quantized Inference</span>
+              <span>SRAM Dataflow</span>
+              <span>Osmania Poster</span>
+              <span>Edge AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SILICON & RTL LAB -->
+    <section class="section" id="interactive-lab">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Interactive Silicon Visualizer</span>
+          <h2 class="section-title">Explore My Hardware Architecture &amp; Flow</h2>
+          <p class="section-subtitle">Click and inspect the core blocks of my SoC research project and the stages of the RTL-to-GDSII ASIC methodology.</p>
+        </div>
+
+        <div class="lab-tabs">
+          <button class="lab-tab-btn active" data-tab="soc-arch">
+            <i class="fa-solid fa-cubes"></i>
+            <span>RISC-V + MAC Accelerator Architecture</span>
+          </button>
+          <button class="lab-tab-btn" data-tab="asic-flow">
+            <i class="fa-solid fa-route"></i>
+            <span>Cadence RTL-to-GDSII ASIC Pipeline</span>
+          </button>
+        </div>
+
+        <!-- Tab 1: Interactive SoC Architecture -->
+        <div class="lab-content active" id="tab-soc-arch">
+          <div class="arch-visualizer">
+            <div class="arch-diagram-wrapper">
+              <div class="arch-diagram">
+                <!-- Bus Interconnect -->
+                <div class="bus-bar">
+                  <span class="bus-label">System Bus &amp; Memory-Mapped Interconnect (MMIO Arbiter)</span>
+                </div>
+
+                <div class="arch-blocks-grid">
+                  <!-- Block 1 -->
+                  <div class="arch-interactive-card" data-block="cpu">
+                    <div class="block-badge">Host Core</div>
+                    <h4>32-bit RISC-V Processor</h4>
+                    <p>Modular RV32I integer pipeline, instruction fetch, decode, ALU, and branch logic.</p>
+                    <div class="block-specs">
+                      <span>ISA: RV32I</span>
+                      <span>5-Stage Pipeline</span>
+                    </div>
+                  </div>
+
+                  <!-- Block 2 -->
+                  <div class="arch-interactive-card highlight-glow" data-block="mac">
+                    <div class="block-badge special">Accelerator</div>
+                    <h4>Custom MAC Engine</h4>
+                    <p>Dedicated Multiply-Accumulate unit optimized for dot-products in ML/DSP matrix kernels.</p>
+                    <div class="block-specs">
+                      <span>Low Latency</span>
+                      <span>Clock Gated</span>
+                    </div>
+                  </div>
+
+                  <!-- Block 3 -->
+                  <div class="arch-interactive-card" data-block="sram">
+                    <div class="block-badge">Memory</div>
+                    <h4>SRAM Subsystem</h4>
+                    <p>High-bandwidth on-chip scratchpad memory for feature maps and accelerator weights.</p>
+                    <div class="block-specs">
+                      <span>Dual-Port Access</span>
+                      <span>Zero Wait-State</span>
+                    </div>
+                  </div>
+
+                  <!-- Block 4 -->
+                  <div class="arch-interactive-card" data-block="ctrl">
+                    <div class="block-badge">Power &amp; Control</div>
+                    <h4>Clock Gating &amp; Power Control</h4>
+                    <p>Integrated clock gating cells (ICG) shutting off idle functional units to slash dynamic power.</p>
+                    <div class="block-specs">
+                      <span>Dynamic Power Sav.</span>
+                      <span>Low PPA</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Live Inspector Pane -->
+              <div class="arch-inspector" id="archInspector">
+                <div class="inspector-header">
+                  <i class="fa-solid fa-circle-info"></i>
+                  <span id="inspectorTitle">Select a block to inspect architecture specs</span>
+                </div>
+                <div class="inspector-body" id="inspectorBody">
+                  <p class="text-muted">Click any hardware block above to view design choices, RTL implementation methodology, and verification strategy.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Interactive ASIC Flow -->
+        <div class="lab-content" id="tab-asic-flow">
+          <div class="asic-stepper-container">
+            <div class="stepper-nav">
+              <button class="step-btn active" data-step="1">
+                <span class="step-num">01</span>
+                <span class="step-name">RTL Synthesis</span>
+              </button>
+              <button class="step-btn" data-step="2">
+                <span class="step-num">02</span>
+                <span class="step-name">Floorplanning</span>
+              </button>
+              <button class="step-btn" data-step="3">
+                <span class="step-num">03</span>
+                <span class="step-name">Placement</span>
+              </button>
+              <button class="step-btn" data-step="4">
+                <span class="step-num">04</span>
+                <span class="step-name">Clock Tree (CTS)</span>
+              </button>
+              <button class="step-btn" data-step="5">
+                <span class="step-num">05</span>
+                <span class="step-name">Routing</span>
+              </button>
+              <button class="step-btn" data-step="6">
+                <span class="step-num">06</span>
+                <span class="step-name">Signoff &amp; STA</span>
+              </button>
+            </div>
+
+            <div class="step-details-card" id="stepDetails">
+              <!-- Dynamically updated by JS -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section section-dark" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Engineering Portfolio</span>
+          <h2 class="section-title">Featured IC Design &amp; VLSI Projects</h2>
+          <p class="section-subtitle">Realized through RTL design, EDA synthesis, timing optimization, and FPGA hardware validation.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="soc">SoC &amp; Research</button>
+          <button class="filter-btn" data-filter="asic">ASIC &amp; Physical Design</button>
+          <button class="filter-btn" data-filter="fpga">FPGA &amp; RTL</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: Major Research Project -->
+          <div class="project-card" data-category="soc">
+            <div class="project-header">
+              <div class="project-type-badge major"><i class="fa-solid fa-flask"></i> Major Research Project</div>
+              <span class="project-status in-progress">Proposed / In Progress</span>
+            </div>
+            
+            <h3 class="project-title">Low-Power RISC-V SoC with Custom MAC Accelerator and SRAM Subsystem</h3>
+            
+            <p class="project-desc">
+              Designing a configurable 32-bit RISC-V SoC with a custom Multiply-Accumulate (MAC) accelerator for matrix-heavy edge workloads. 
+              Features SRAM memory subsystem, memory-mapped interface, clock gating, and full verification.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-tag">Verilog HDL</span>
+              <span class="tech-tag">RISC-V RV32I</span>
+              <span class="tech-tag">Custom MAC Engine</span>
+              <span class="tech-tag">Xilinx Vivado</span>
+              <span class="tech-tag">Cadence Genus</span>
+              <span class="tech-tag">Cadence Innovus</span>
+            </div>
+
+            <div class="project-metrics-box">
+              <div class="p-metric">
+                <span class="p-metric-val">32-bit</span>
+                <span class="p-metric-lbl">Architecture</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">Clock-Gated</span>
+                <span class="p-metric-lbl">Power Strategy</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">FPGA + ASIC</span>
+                <span class="p-metric-lbl">Prototyping</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-project="proj-soc">
+                <i class="fa-solid fa-eye"></i> View Deep Dive
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2: RTL to GDSII Cadence -->
+          <div class="project-card" data-category="asic">
+            <div class="project-header">
+              <div class="project-type-badge asic"><i class="fa-solid fa-microchip"></i> ASIC Physical Design</div>
+              <span class="project-status completed">Completed</span>
+            </div>
+            
+            <h3 class="project-title">RTL-to-GDSII Implementation of 32-bit Low-Power RISC-V Processor</h3>
+            
+            <p class="project-desc">
+              Explored end-to-end backend implementation using 45nm technology library on Cadence EDA suite. 
+              Conducted synthesis, floorplanning, placement, CTS, routing, setup/hold timing closure, and IR drop analysis.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-tag">Cadence Innovus</span>
+              <span class="tech-tag">Cadence Genus</span>
+              <span class="tech-tag">Tempus (STA)</span>
+              <span class="tech-tag">Voltus (IR Drop)</span>
+              <span class="tech-tag">45nm Tech Node</span>
+              <span class="tech-tag">PPA Analysis</span>
+            </div>
+
+            <div class="project-metrics-box">
+              <div class="p-metric">
+                <span class="p-metric-val">45 nm</span>
+                <span class="p-metric-lbl">PDK Node</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">Zero Violations</span>
+                <span class="p-metric-lbl">Setup / Hold Closure</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">Full Backend</span>
+                <span class="p-metric-lbl">RTL to GDSII</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-project="proj-asic">
+                <i class="fa-solid fa-eye"></i> View Deep Dive
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3: Smart FPGA-Based Charging Adapter -->
+          <div class="project-card" data-category="fpga">
+            <div class="project-header">
+              <div class="project-type-badge fpga"><i class="fa-solid fa-bolt"></i> FPGA / Digital Control</div>
+              <span class="project-status completed">Completed</span>
+            </div>
+            
+            <h3 class="project-title">Smart FPGA-Based Charging Adapter with Programmable Control</h3>
+            
+            <p class="project-desc">
+              Developed an FPGA-based intelligent charging adapter architecture utilizing programmable digital logic. 
+              Implemented dynamic power management state machines, hardware safety interlocks, and operational telemetry.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-tag">FPGA Logic</span>
+              <span class="tech-tag">Verilog HDL</span>
+              <span class="tech-tag">FSM Design</span>
+              <span class="tech-tag">Power Management</span>
+              <span class="tech-tag">Digital Systems</span>
+            </div>
+
+            <div class="project-metrics-box">
+              <div class="p-metric">
+                <span class="p-metric-val">Real-Time</span>
+                <span class="p-metric-lbl">Digital Control</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">Reconfigurable</span>
+                <span class="p-metric-lbl">Hardware States</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">Hardware</span>
+                <span class="p-metric-lbl">Safety Logic</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-project="proj-fpga">
+                <i class="fa-solid fa-eye"></i> View Deep Dive
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 4: 32-bit ALU -->
+          <div class="project-card" data-category="fpga">
+            <div class="project-header">
+              <div class="project-type-badge rtl"><i class="fa-solid fa-calculator"></i> Digital Datapath</div>
+              <span class="project-status completed">Completed</span>
+            </div>
+            
+            <h3 class="project-title">FPGA Implementation of 32-bit ALU Using Verilog HDL</h3>
+            
+            <p class="project-desc">
+              Designed, verified, and synthesized a 32-bit Arithmetic Logic Unit supporting multi-operation arithmetic, logical, 
+              comparison, and barrel shifting operations with testbench-driven functional verification.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-tag">Verilog HDL</span>
+              <span class="tech-tag">Xilinx Vivado</span>
+              <span class="tech-tag">Simulation &amp; Testbenches</span>
+              <span class="tech-tag">Datapath Architecture</span>
+              <span class="tech-tag">FPGA Mapping</span>
+            </div>
+
+            <div class="project-metrics-box">
+              <div class="p-metric">
+                <span class="p-metric-val">32-bit</span>
+                <span class="p-metric-lbl">Operand Width</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">16+ Ops</span>
+                <span class="p-metric-lbl">Instruction Set</span>
+              </div>
+              <div class="p-metric">
+                <span class="p-metric-val">100% Pass</span>
+                <span class="p-metric-lbl">Testbench Coverage</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-project="proj-alu">
+                <i class="fa-solid fa-eye"></i> View Deep Dive
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH PUBLICATIONS & PRESENTATIONS -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Scholarly Contributions</span>
+          <h2 class="section-title">Research Presentations &amp; Posters</h2>
+          <p class="section-subtitle">Communicating technical findings to academic peers and faculty.</p>
+        </div>
+
+        <div class="pub-card">
+          <div class="pub-badge"><i class="fa-solid fa-award"></i> Osmania University Research Presentation</div>
+          <div class="pub-body">
+            <h3 class="pub-title">"VLSI Implementation of Neural Networks for Edge AI Applications"</h3>
+            <div class="pub-authors">
+              <strong>Gamalapally Madhava Sai Krishna</strong> &bull; Presented at Osmania University
+            </div>
+            <p class="pub-abstract">
+              Investigated specialized digital hardware architectures for edge-device machine learning inference. 
+              The study evaluated hardware resource constraints, low-power digital datapath techniques, fixed-point precision tradeoffs, 
+              and memory bandwidth optimization required for real-time neural network acceleration in silicon.
+            </p>
+            <div class="pub-meta">
+              <span><i class="fa-solid fa-calendar"></i> Academic Presentation</span>
+              <span><i class="fa-solid fa-location-dot"></i> Hyderabad, India</span>
+              <span><i class="fa-solid fa-tag"></i> Edge AI &bull; Hardware Acceleration &bull; Low-Power VLSI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS & EDA ECOSYSTEM -->
+    <section class="section section-dark" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Technical Competencies</span>
+          <h2 class="section-title">EDA Tools, Languages &amp; Methodologies</h2>
+          <p class="section-subtitle">Comprehensive toolkit spanning front-end RTL development to back-end physical signoff.</p>
+        </div>
+
+        <div class="skills-matrix-grid">
+          <!-- Category 1 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <i class="fa-solid fa-microchip cat-icon"></i>
+              <h4>Digital IC Design &amp; VLSI</h4>
+            </div>
+            <ul class="skill-item-list">
+              <li><span>Digital Logic Design &amp; RTL</span> <span class="skill-level advanced">Advanced</span></li>
+              <li><span>Verilog HDL Modeling</span> <span class="skill-level advanced">Advanced</span></li>
+              <li><span>CMOS &amp; MOSFET Fundamentals</span> <span class="skill-level advanced">Advanced</span></li>
+              <li><span>Low-Power Design Methodologies</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>ASIC Design Flow Architecture</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>Finite State Machines (FSM)</span> <span class="skill-level advanced">Advanced</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <i class="fa-solid fa-layer-group cat-icon"></i>
+              <h4>Physical Design (Backend)</h4>
+            </div>
+            <ul class="skill-item-list">
+              <li><span>Logic Synthesis &amp; Mapping</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>Floorplanning &amp; Power Planning</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>Placement &amp; Congestion Analysis</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>Clock Tree Synthesis (CTS)</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>Routing &amp; DRC / LVS Checking</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>Static Timing Analysis (STA) &amp; PPA</span> <span class="skill-level intermediate">Proficient</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <i class="fa-solid fa-wrench cat-icon"></i>
+              <h4>EDA Tools &amp; Prototyping</h4>
+            </div>
+            <div class="eda-logos-grid">
+              <div class="eda-badge" title="Cadence Innovus - Physical Design">
+                <i class="fa-solid fa-circle-nodes"></i>
+                <span>Cadence Innovus</span>
+              </div>
+              <div class="eda-badge" title="Cadence Genus - RTL Synthesis">
+                <i class="fa-solid fa-code-branch"></i>
+                <span>Cadence Genus</span>
+              </div>
+              <div class="eda-badge" title="Cadence Tempus - Timing Signoff">
+                <i class="fa-solid fa-stopwatch"></i>
+                <span>Cadence Tempus</span>
+              </div>
+              <div class="eda-badge" title="Cadence Voltus - Power & IR Drop">
+                <i class="fa-solid fa-bolt-lightning"></i>
+                <span>Cadence Voltus</span>
+              </div>
+              <div class="eda-badge" title="Cadence Virtuoso - Custom IC">
+                <i class="fa-solid fa-wave-square"></i>
+                <span>Cadence Virtuoso</span>
+              </div>
+              <div class="eda-badge" title="Xilinx Vivado - FPGA Design">
+                <i class="fa-solid fa-cube"></i>
+                <span>Xilinx Vivado</span>
+              </div>
+              <div class="eda-badge" title="KiCad - PCB Design">
+                <i class="fa-solid fa-compass-drafting"></i>
+                <span>KiCad</span>
+              </div>
+              <div class="eda-badge" title="Multisim - Circuit Simulation">
+                <i class="fa-solid fa-sliders"></i>
+                <span>Multisim</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <i class="fa-solid fa-code cat-icon"></i>
+              <h4>Programming &amp; Research Analysis</h4>
+            </div>
+            <ul class="skill-item-list">
+              <li><span>Python (Automation &amp; Data Analysis)</span> <span class="skill-level advanced">Proficient</span></li>
+              <li><span>C Programming (Embedded &amp; Systems)</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>MATLAB (Signal Modeling &amp; Math)</span> <span class="skill-level intermediate">Proficient</span></li>
+              <li><span>Literature Review &amp; Tech Investigation</span> <span class="skill-level advanced">Advanced</span></li>
+              <li><span>Comparative PPA Design Trade-offs</span> <span class="skill-level advanced">Advanced</span></li>
+              <li><span>Technical Documentation &amp; LaTeX</span> <span class="skill-level advanced">Advanced</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL TRAINING & CERTIFICATIONS -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Industry Immersion</span>
+          <h2 class="section-title">Industrial Training &amp; Certifications</h2>
+          <p class="section-subtitle">Rigorous professional development with semiconductor industry leaders and specialized institutes.</p>
+        </div>
+
+        <div class="experience-wrapper">
+          <!-- Industrial Training Card -->
+          <div class="exp-industrial-card">
+            <div class="exp-header">
+              <div class="exp-icon"><i class="fa-solid fa-industry"></i></div>
+              <div>
+                <h3 class="exp-role">VLSI Physical Design Industrial Training</h3>
+                <div class="exp-org">Entuple Technologies &amp; SSIT &bull; 2025</div>
+              </div>
+            </div>
+            <div class="exp-body">
+              <p>Underwent specialized physical design training covering modern backend IC implementation:</p>
+              <ul class="styled-list">
+                <li>Hands-on execution of full backend VLSI implementation: Synthesis, floorplanning, power grid routing, placement, CTS, and detailed routing.</li>
+                <li>Performed deep timing analysis: Setup and hold slack calculation, clock jitter compensation, skew optimization, and critical path debugging.</li>
+                <li>Conducted congestion maps analysis, global routing estimation, and physical design optimization exercises using industry EDA environments.</li>
+                <li>Evaluated Power, Performance, and Area (PPA) trade-offs across various constraint configurations.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Certifications Grid -->
+          <div class="certs-section">
+            <h3 class="certs-title"><i class="fa-solid fa-certificate"></i> Specialized Professional Certifications</h3>
+            
+            <div class="certs-grid">
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>RTL-to-GDSII Flow Training</strong>
+                  <span>SSIT</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>FIFO Design &amp; Architecture</strong>
+                  <span>SSIT</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>System-on-Chip (SoC) Design</strong>
+                  <span>Maven Silicon</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>Design Verification Fundamentals</strong>
+                  <span>Maven Silicon</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>Mixed-Signal IC Design</strong>
+                  <span>Maven Silicon</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>Introduction to Semiconductors</strong>
+                  <span>Intel</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>Low Power Design Techniques</strong>
+                  <span>Coursera</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>Research Techniques</strong>
+                  <span>Coursera</span>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <i class="fa-solid fa-award cert-icon"></i>
+                <div class="cert-content">
+                  <strong>Sensors and Actuators</strong>
+                  <span>NPTEL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Leadership & Extra-Curriculars -->
+          <div class="leadership-card">
+            <h3 class="leadership-heading"><i class="fa-solid fa-users"></i> Leadership &amp; Academic Service</h3>
+            <div class="leadership-grid">
+              <div class="lead-item">
+                <div class="lead-num">01</div>
+                <div>
+                  <strong>Class Representative (3 Consecutive Years)</strong>
+                  <p>Liaison between faculty and student body, coordinating academic matters and advocating for peer learning initiatives.</p>
+                </div>
+              </div>
+              <div class="lead-item">
+                <div class="lead-num">02</div>
+                <div>
+                  <strong>Project Expo &amp; Technical Coordination</strong>
+                  <p>Organized university project exhibitions, managed student presentations, and coordinated event logistics.</p>
+                </div>
+              </div>
+              <div class="lead-item">
+                <div class="lead-num">03</div>
+                <div>
+                  <strong>Hackathons &amp; Technical Ideation</strong>
+                  <p>Supported hackathon coordination; active participant in IEEE technical ideation on FPGA architectures and Edge AI.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & GRADUATE INQUIRIES -->
+    <section class="section section-dark" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Academic Outreach</span>
+          <h2 class="section-title">Connect &amp; Collaborate</h2>
+          <p class="section-subtitle">Interested in discussing graduate research opportunities, VLSI projects, or prospective admissions.</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Info Column -->
+          <div class="contact-info-panel">
+            <h3>Get in Touch</h3>
+            <p>
+              I am eager to connect with professors, research supervisors, and VLSI engineers. 
+              Whether you are evaluating applicants for Master's/Ph.D. research in IC Design or discussing potential research collaboration, 
+              feel free to reach out.
+            </p>
+
+            <div class="contact-methods">
+              <div class="method-card">
+                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="method-details">
+                  <span class="label">Email Address</span>
+                  <a href="mailto:madhavsaikrishna123@gmail.com" class="value">madhavsaikrishna123@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="madhavsaikrishna123@gmail.com" title="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="method-card">
+                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="method-details">
+                  <span class="label">Phone / WhatsApp</span>
+                  <a href="tel:+918309366598" class="value">+91 8309366598</a>
+                </div>
+                <button class="copy-btn" data-copy="+918309366598" title="Copy Phone">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="method-card">
+                <div class="method-icon"><i class="fa-brands fa-linkedin"></i></div>
+                <div class="method-details">
+                  <span class="label">LinkedIn</span>
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="value">Connect on LinkedIn &rarr;</a>
+                </div>
+              </div>
+
+              <div class="method-card">
+                <div class="method-icon"><i class="fa-brands fa-github"></i></div>
+                <div class="method-details">
+                  <span class="label">GitHub Repositories</span>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="value">Explore RTL Code on GitHub &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="academic-note">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Guntur / Andhra Pradesh, India &bull; Open to relocation for Graduate Research</span>
+            </div>
+          </div>
+
+          <!-- Contact / Email Launch Form -->
+          <div class="contact-form-panel">
+            <form id="contactForm" class="contact-form" onsubmit="handleFormSubmit(event)">
+              <div class="form-group">
+                <label for="name">Your Name / Title</label>
+                <input type="text" id="name" name="name" placeholder="Prof. / Dr. / Engineer Name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email Address</label>
+                <input type="email" id="email" name="email" placeholder="name@institution.edu" required>
+              </div>
+
+              <div class="form-group">
+                <label for="affiliation">Institution / Organization</label>
+                <input type="text" id="affiliation" name="affiliation" placeholder="e.g. National Taiwan University / Lab / Company">
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Topic / Purpose</label>
+                <select id="subject" name="subject">
+                  <option value="Graduate Admissions / Research Inquiries">Graduate Admissions / Research Inquiries</option>
+                  <option value="VLSI / IC Design Project Discussion">VLSI / IC Design Project Discussion</option>
+                  <option value="Research Paper / Technical Collaboration">Research Paper / Technical Collaboration</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Share your inquiry or project feedback..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Send Message via Email Client</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: PROJECT DEEP DIVE -->
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Close Modal">&times;</button>
+        <div id="modalBody">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-chip"><i class="fa-solid fa-microchip"></i></span>
+        <div>
+          <h4>Gamalapally Madhava Sai Krishna</h4>
+          <p>IC Design &bull; VLSI &bull; Computer Architecture Researcher</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="mailto:madhavsaikrishna123@gmail.com">Email</a>
+      </div>
+
+      <div class="footer-copy">
+        &copy; <span id="currentYear"></span> G. M. Sai Krishna. Built for GitHub Pages &amp; Academic Admissions.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
